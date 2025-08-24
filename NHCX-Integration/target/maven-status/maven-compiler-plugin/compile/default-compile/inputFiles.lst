@@ -1,6 +1,13 @@
 /app/NHCX-Integration/src/main/java/com/example/nhcxintegration/model/PatientClaim.java
 /app/NHCX-Integration/src/main/java/com/example/nhcxintegration/controller/HelloController.java
-/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/NhcxIntegrationApplication.java
 /app/NHCX-Integration/src/main/java/com/example/nhcxintegration/scheduler/ClaimScheduler.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/service/NHCXEligibilityService.java
 /app/NHCX-Integration/src/main/java/com/example/nhcxintegration/repository/PatientClaimRepository.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/exception/GlobalExceptionHandler.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/NhcxIntegrationApplication.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/exception/NchxApiErrorException.java
 /app/NHCX-Integration/src/main/java/com/example/nhcxintegration/service/ClaimService.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/dto/CoverageEligibilityResponse.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/dto/CoverageEligibilityRequest.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/dto/EligibilityRequest.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/controller/EligibilityController.java
