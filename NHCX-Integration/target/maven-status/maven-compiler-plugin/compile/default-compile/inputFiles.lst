@@ -1,0 +1,6 @@
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/model/PatientClaim.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/controller/HelloController.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/NhcxIntegrationApplication.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/scheduler/ClaimScheduler.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/repository/PatientClaimRepository.java
+/app/NHCX-Integration/src/main/java/com/example/nhcxintegration/service/ClaimService.java
